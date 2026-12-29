@@ -18,9 +18,7 @@ The [shape of the data](https://github.com/sa-kei728/reelweave-core/blob/main/do
 
 ## Required (rough draft)
 
-1. Give volume, silence, and changes of the picture, with the time and the certainty.
-2. Make it possible to add ways of detection for each subject later.
-3. Say so when something is not certain.
+Volume, silence, and movement in the picture, with the time and the certainty. What a movement means is left to the part for the subject. The [requirements](docs/requirements.md) have the details, and what to check with the sample made by hand.
 
 ## Not in scope
 
