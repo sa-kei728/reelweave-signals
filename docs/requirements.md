@@ -2,7 +2,7 @@
 
 [日本語](ja/requirements.md)
 
-A rough draft that nobody has agreed to yet. [Decided] is what the owner of the repository decided, and [guess] is what nobody has checked yet. A requirement without a mark is a proposal. No code is written until the owner has seen the sample made by hand and decided to go on ([D-2 of reelweave-core](https://github.com/sa-kei728/reelweave-core/blob/main/docs/decisions/D-2.md), in Japanese).
+A rough draft that the owner of the repository accepted on 2026-12-30 ([D-4](decisions/D-4.md), in Japanese). [Decided] is what the owner decided, and [guess] is what nobody has checked yet. The owner accepted a draft: a [guess] or a provisional number is not known to be right until the sample made by hand has shown it. No code is written until the owner has seen the sample made by hand and decided to go on ([D-2 of reelweave-core](https://github.com/sa-kei728/reelweave-core/blob/main/docs/decisions/D-2.md), in Japanese).
 
 ## Concept
 
@@ -27,7 +27,7 @@ The plan guesses that "intense movement that anybody can see" is the event with 
 | C. An existing tool finds the body of a person | Size of the movement of the person, and the speed of repetition | [Guess] It often fails in the dark, when a part of the body is hidden, and in fast movement. Nobody has looked for a tool yet |
 | D. Not given by this part | What a movement means, whether it succeeded, and the weight of an event | The part for the subject reads the signals and adds these |
 
-- The proposal is to start with A and B, and to think about C only when the sample shows that B is not enough.
+- Start with A and B. Think about C only when the sample shows that B is not enough.
 - "Much movement" is the result of a comparison within one recording. Something is always picked, also when nothing happens in the recording. It cannot be compared with another recording.
 
 ## Requirements
@@ -52,7 +52,7 @@ A number marked "provisional" was not measured. The recording of the sample deci
 - Certainty says how likely it is right, and not how important it is. How to set it for a value that is only measured (REQ-001, REQ-003) is not decided yet.
 - Times are seconds of the original footage. The [shape of the data](https://github.com/sa-kei728/reelweave-core/blob/main/docs/data.md) in `reelweave-core` defines the items.
 - REQ-009 rewords "Make it possible to add ways of detection for each subject later" of the README. Ways of detection are not plugged into this part. The part for the subject adds its own signals.
-- The proposal leaves transcription out of what is built first. Whether the sample used speech decides whether it is needed.
+- Transcription is not part of what is built first. Whether the sample used speech decides whether it is needed.
 
 ## What to check with the sample made by hand
 
