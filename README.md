@@ -12,7 +12,9 @@ Analysis of signals. It extracts what happened and when from the sound and the p
 ## Data passed on
 
 - **Takes:** the list of footage
-- **Gives:** signals (time or section, kind, value, certainty, and how it was found)
+- **Gives:** signals (number, time or section, kind, value, certainty, weight if there is one, and how it was found)
+
+The [shape of the data](https://github.com/sa-kei728/reelweave-core/blob/main/docs/data.md) in `reelweave-core` is the source of truth. It is in Japanese.
 
 ## Required (rough draft)
 
