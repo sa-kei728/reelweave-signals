@@ -4,7 +4,7 @@
 
 ## Project
 
-reelweave-signals is one part of reelweave, a set of tools for making videos out of recordings. Analysis of signals. It extracts what happened and when from the sound and the picture. There is no code yet: start from the rough draft of the requirements in `README.md`, and from `docs/architecture.md` of the repository `reelweave`.
+reelweave-signals is one part of reelweave, a set of tools for making videos out of recordings. Analysis of signals. It extracts what happened and when from the sound and the picture. There is no code yet: start from the rough draft of the requirements in `docs/requirements.md`, and from `docs/architecture.md` of the repository `reelweave`.
 
 Keep everything here fit for a public repository, also in commits, issues, and pull requests: no personal data, no information about an employer, and no links that only the owner can open. Never commit recordings, music, or images of games.
 
