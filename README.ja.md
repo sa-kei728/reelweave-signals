@@ -12,9 +12,9 @@
 ## 受け渡すデータ
 
 - **受け取るもの:** 素材の一覧
-- **渡すもの:** 手がかり(番号、時刻または区間、種類、値、確かさ、重さ(なくてもよい)、調べた方法)
+- **渡すもの:** 手がかり
 
-正しい定義は、`reelweave-core`の[データの形](https://github.com/sa-kei728/reelweave-core/blob/main/docs/data.md)にあります。
+どちらの項目も、`reelweave-core`の[データの形](https://github.com/sa-kei728/reelweave-core/blob/main/docs/data.md)で決めています。バージョンの番号は、まだありません。
 
 ## 必須の要求(粗案)
 
